@@ -215,7 +215,30 @@ Development
 
 ---
 
-## 💼 Featured Project
+## 💼 Featured Projects
+
+### 📄 PDFPup — Free Online PDF Tools
+
+A full-stack PDF utility platform where users can convert and edit PDF files quickly, without creating an account. Files are processed in the background and deleted from the server after delivery.
+
+🌐 **Live:** [pdfpup.app](https://pdfpup.app)
+
+**Key Features:**
+
+* 🔄 PDF & document conversion (JPG/PNG ↔ PDF, Word, Excel, PowerPoint)
+* 🧩 Organize PDFs — merge, split, rotate and reorder pages
+* 🗜️ Compress and optimize PDF files
+* 🔤 OCR to extract text from scanned PDFs
+* ⚙️ Queue-based background processing with BullMQ and Redis
+* 🧹 Temporary file storage with automatic cleanup
+* 🔐 Google OAuth for community features (feature requests, bug reports, voting)
+* 🐳 Dockerized production deployment with HTTPS
+
+**Technologies:**
+
+`Next.js` `TypeScript` `Tailwind CSS` `NestJS` `PostgreSQL` `Prisma` `Redis` `BullMQ` `pdf-lib` `LibreOffice` `Poppler` `Tesseract` `Docker` `Caddy` `Cloudflare`
+
+---
 
 ### 🏪 Guptodhan — Multivendor Marketplace
 
