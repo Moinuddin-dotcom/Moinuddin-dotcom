@@ -240,27 +240,27 @@ A full-stack PDF utility platform where users can convert and edit PDF files qui
 
 ---
 
-### 🏪 Guptodhan — Multivendor Marketplace
+### 💎 Prime Jewellery — Global Gold & Silver Platform
 
-A full-stack multivendor marketplace platform with multiple business modules and real-time functionality.
+A full-stack jewellery and precious-metals platform where people from **all countries around the world** can buy gold and silver online. The gold-buying experience is built as a dedicated module, alongside a referral-driven selling system, a team rank structure and flexible installment purchases.
+
+🌐 **Live:** [primejewellery.com](https://primejewellery.com)
 
 **Key Features:**
 
-* 🛒 E-commerce marketplace
-* 🏪 Vendor store management
-* 🛍️ Buy & Sell marketplace
-* 🧑‍💼 Service marketplace
-* 💬 Real-time chat using Socket.IO
-* 🔐 Authentication & authorization
-* 🔎 Search functionality
-* 📦 Product & order management
-* 💳 Checkout workflow
-* 📊 Vendor dashboard
+* 🌍 **International Gold Purchase Module** — users from any country can buy gold online
+* 🥈 **Silver Purchase** — buy silver through the same platform
+* 🤝 **Referral-Based Gold Selling** — a user can refer other users and sell gold through their referrals
+* 🏆 **Team Rank System** — rank progression based on team and referral activity
+* 💳 **Installment Gold Purchase** — buy gold in flexible installments
+* 📲 **WhatsApp OTP Verification** — phone verification at registration
+* 🔐 Authentication & authorization with secure user accounts
+* 📊 User dashboard to track purchases, installments, referrals and team performance
 * 🎯 Responsive UI
 
 **Technologies:**
 
-`Next.js` `React` `TypeScript` `Tailwind CSS` `Node.js` `Express.js` `MongoDB` `Socket.IO`
+`Next.js` `React` `TypeScript` `Tailwind CSS` `Node.js`
 
 ---
 
