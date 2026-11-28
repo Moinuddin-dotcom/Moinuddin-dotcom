@@ -53,6 +53,7 @@ I work across both frontend and backend development, with a strong focus on **Ne
 
 I enjoy turning ideas into real-world products — from designing responsive user interfaces to building APIs, authentication systems, databases and scalable backend architectures.
 
+* 🏢 Currently working as a **Full Stack Developer** at **WAFFAQ Solutions Limited** (Dubai-based company, remote)
 * 🚀 Full-Stack Developer focused on modern web technologies
 * 💻 Building responsive and production-ready web applications
 * ⚛️ Strong experience with React.js and Next.js
@@ -244,7 +245,7 @@ A full-stack PDF utility platform where users can convert and edit PDF files qui
 
 A full-stack jewellery and precious-metals platform where people from **all countries around the world** can buy gold and silver online. The gold-buying experience is built as a dedicated module, alongside a referral-driven selling system, a team rank structure and flexible installment purchases.
 
-🌐 **Live:** [primejewellery.com](https://primejewellery.com)
+🌐 **Live:** [primejewellery.ae](https://primejewellery.ae/)
 
 **Key Features:**
 
